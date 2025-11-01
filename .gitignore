@@ -1,0 +1,48 @@
+# .NET Specific
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.log
+*.pdb
+*.pidb
+*.vshost.*
+*.opendata
+*.VC.db
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# Rider files
+.idea/
+*.sln.DotSettings.user
+
+# Angular Specific
+# Dependency directories
+/node_modules
+
+# Build artifacts
+/dist
+/build
+
+# IDE-specific (VS Code)
+.vscode/
+
+# Environment variables
+.env
+
+# Logs and cache
+*.log
+.angular/cache
